@@ -88,8 +88,6 @@ var calendarID;
 
 This code snippet creates a UoACalendarClient object, which is used to create calendars, events and search for already existing events. The variable calendarID is used to store the id of the calendar we create (next).
 
-Fill in the createCalendar function, using the addCalendar method of the UoACalendarClient object as shown below. The data object in the onSuccess callback contains the id of the new calendar (data.id) which you should store in calendarID for later use.
-
 ```javascript
 function createCalendar()
 {
@@ -118,11 +116,70 @@ function createCalendar()
     );
 }
 ```
+Fill in the createCalendar function, using the addCalendar method of the UoACalendarClient object as shown below. The data object in the onSuccess callback contains the id of the new calendar (data.id) which you should store in calendarID for later use.
+
 > Note: All functions take `onSuccess` and `onError` callbacks as optional parameters, so you don't need to provide them if not needed.
 
 ### 7.2) Create an event
 
+Next, call the addEvent method of the UoACalendarClient object to create an event.
+
+```javascript
+function addEvent()
+{
+	client.addEvent(calendarID, { title: "hello", start: new Date()}, 
+		
+		/**
+		 * onSuccess callback
+		 * @param res: response
+		 * @param data: deserialized new event data e.g. { name: "Star Wars Release Date", id: 1 }
+		 */
+		function(res, data) {
+			console.log(res);
+			console.log(data);
+			alert('Succeeded. Event id: ' + data.id);
+		},
+		
+		/**
+		 * onError callback
+		 * @param res: response
+		 */
+		function(res, data) {
+			alert('Failed to add event');
+		}
+	);
+}
+```
+
+You need to supply the calendarID you received previously, json data for the event (only title and start are compulsory) and the callbacks to process the results.
+
+> There are a number of options for setting event data, examples include: {allDay: false, description: "My event description", end: new Date(), location: "work", reminder: "do this", start: new Date(), status: "In progress", summary: "hello", title: "hello", todo: false, url: "www.google.com"}
+
 ### 7.3) Find an event
+
+```javascript
+function findEvent()
+{
+	client.findEvents(calendarID, new Date(1977, 5, 25), new Date(),
+		
+		/**
+		 * onSuccess callback
+		 * @param res: response
+		 * @param data: deserialized event array e.g. [{name: "Star Wars Release Date", id: 1},
+		 * {name: "Lunch", id: 2}]
+		 */
+		function(res, data) {
+			console.log(res);
+			console.log(data);
+			alert('I found these events: ' + data.toString());
+		},
+		// onError callback
+		function(res, data) {
+			alert('Failed to find events');
+		}
+	);
+}
+```
 
 ## 8) Using your own API token
 
