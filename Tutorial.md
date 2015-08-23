@@ -47,6 +47,19 @@ Starting up http-server, serving ./ on port: 8000
 Hit CTRL-C to stop the server
 ```
 
+## 8) Using your own API token
+
+Download curl...
+
+Before getting started you should obtain an API token, which can be retrieved using your UPI credentials:
+
+```
+$ curl -X POST -d "username=$USERNAME&password=$PASSWORD" http://sitcalprd01.its.auckland.ac.nz:8000/api-token-auth
+{"token":"<YOUR_API_TOKEN>"}
+```
+
+Copy JUST the value of the token returned by the server. Make sure you keep this token safe as it is used by the server to determine the user that sends the requests as means of authentication.
+
 ## 6) Running your first example program
 
 In this first example we will run the calendar user interface. You will use this when programming the API examples to check that your API calls are working.
@@ -157,6 +170,8 @@ You need to supply the calendarID you received previously, json data for the eve
 
 ### 7.3) Find an event
 
+The last function of UoACalendarClient object, findEvents, is used to return an array of events that have been added to the calendar.
+
 ```javascript
 function findEvent()
 {
@@ -181,15 +196,5 @@ function findEvent()
 }
 ```
 
-## 8) Using your own API token
+The function finds events for a particular calender, specified by calendarID and a date range. Add callback methods to process the results.
 
-Download curl...
-
-Before getting started you should obtain an API token, which can be retrieved using your UPI credentials:
-
-```
-$ curl -X POST -d "username=$USERNAME&password=$PASSWORD" http://sitcalprd01.its.auckland.ac.nz:8000/api-token-auth
-{"token":"<YOUR_API_TOKEN>"}
-```
-
-Copy JUST the value of the token returned by the server. Make sure you keep this token safe as it is used by the server to determine the user that sends the requests as means of authentication.
