@@ -47,7 +47,9 @@ Starting up http-server, serving ./ on port: 8000
 Hit CTRL-C to stop the server
 ```
 
-## 6) Getting your own API token
+## 6) Getting your own API token (not working, skip this step)
+
+This isn't working, so skip this step for now. You will need to do this to edit your own calendar.
 
 Before getting started you should obtain an API token, which can be retrieved using your UPI credentials.
 
