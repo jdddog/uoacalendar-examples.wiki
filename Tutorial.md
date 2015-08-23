@@ -65,8 +65,7 @@ The page should look like this:
 
 We will now use the uoacalendar-js API to create a calendar, create an event and search for existing events. Boilerplate code has already been setup for you.
 
-The html file for these examples is: tutorial.html (you shouldn't need to change this)
-The js file you will edit whilst writing these examples is: js/tutorial.js
+The html file for these examples is: tutorial.html (you shouldn't need to change this). The js file you will edit whilst writing these examples is: js/tutorial.js
 
 ### 7.1) Create a calendar
 
