@@ -26,7 +26,7 @@ We are now going to fork the uoacalendar-examples project so that you can make c
 1. Navigate to the following GitHub project: github.com/jdddog/uoacalendar-examples
 2. Click Fork (top right corner of the screen)
 3. Click Clone in Desktop
-4. Choose a folder to clone the project and click OK. You should now see uoacalendar-examples appear in the list of cloned GitHub projects on the left in Git Desktop.
+4. Choose a folder to clone the project and click OK. You should now see uoacalendar-examples in the list of projects to the left.
 
 To find the project in explorer, right click the uoacalendar-examples project in GitHub Desktop and choose Open in Explorer.
 
