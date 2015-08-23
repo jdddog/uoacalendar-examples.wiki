@@ -10,7 +10,7 @@ https://desktop.github.com/
 
 ## 3) Add git.exe to your PATH
 
-git.exe is located on the following path: _C:\Users\<user name>\AppData\Local\GitHub\PortableGit/_<random chars>\bin_ This path differs based on your user name and the name of the PortableGit folder.
+git.exe is located on the following path: _C:\Users\<user name>\AppData\Local\GitHub\PortableGit\_<random chars>\bin_ This path differs based on your user name and the name of the PortableGit folder.
 
 1. Search for environment variables using the system search
 2. Click _Edit the system environment variables_
