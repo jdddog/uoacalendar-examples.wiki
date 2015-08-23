@@ -152,9 +152,9 @@ Fill in the createCalendarClick function, using the addCalendar method of the Uo
 Next, fill in the addEventClick function, which calls the addEvent method of the UoACalendarClient object to create an event.
 
 ```javascript
-function addEvent()
+function addEventClick()
 {
-	client.addEventClick(calendarID, { title: "hello", start: new Date()}, 
+	client.addEvent(calendarID, { title: "hello", start: new Date()}, 
 		
 		/**
 		 * onSuccess callback
