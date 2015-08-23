@@ -51,7 +51,7 @@ Hit CTRL-C to stop the server
 
 Before getting started you should obtain an API token, which can be retrieved using your UPI credentials.
 
-To do this, first [http://curl.haxx.se/latest.cgi?curl=win64-nossl](download curl.). Run the following from a command line window, substituing your UoA username and password. It returns an API token.
+To do this, first [download curl](http://curl.haxx.se/latest.cgi?curl=win64-nossl) and open a command window in the same directory as curl.exe. Run the following from a command line window, substituing your UoA username and password. This returns your API token.
 
 ```bash
 $ curl -X POST -d "username=$USERNAME&password=$PASSWORD" http://sitcalprd01.its.auckland.ac.nz:8000/api-token-auth
