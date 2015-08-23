@@ -79,6 +79,47 @@ You will add code to these functions whilst completing the following examples.
 
 ### 7.1) Create a calendar
 
+The first step is to create a calendar.
+
+```javascript
+var client = new UoACalendarClient({ apiToken: "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJvcmlnX2lhdCI6MTQyMjQ5ODk0OSwiZXhwIjoxNDIyNDk5MjQ5LCJ1c2VyX2lkIjoyLCJ1c2VybmFtZSI6ImRldmVsb3BlciIsImVtYWlsIjoidGVzdEBhdWNrbGFuZC5hYy5ueiJ9.7jLkEBovT2HvT2noL4xdIhddaY8wpZpEVYEDHnnNm1Y"});
+var calendarID;
+```
+
+This code snippet creates a UoACalendarClient object, which is used to create calendars, events and search for already existing events. The variable calendarID is used to store the id of the calendar we create (next).
+
+Fill in the createCalendar function, using the addCalendar method of the UoACalendarClient object as shown below. The data object in the onSuccess callback contains the id of the new calendar (data.id) which you should store in calendarID for later use.
+
+```javascript
+function createCalendar()
+{
+    client.addCalendar("My Calendar",
+	
+        /**
+        * onSuccess callback
+        * @param res: response
+        * @param data: deserialized new calendar data e.g. { name: "My Calendar", id: 1 }
+        */
+        function(res, data) {
+            console.log(res);
+            console.log(data);
+            calendarID = data.id; //Sign new calendar id to global
+            alert('Succeeded. Calendar id: ' + data.id);
+        },
+		
+        /**
+        * onError callback
+        * @param res: response
+        */
+		 
+        function(res, data) {
+            alert('Failed to create calendar');
+        }
+    );
+}
+```
+> Note: All functions take `onSuccess` and `onError` callbacks as optional parameters, so you don't need to provide them if not needed.
+
 ### 7.2) Create an event
 
 ### 7.3) Find an event
