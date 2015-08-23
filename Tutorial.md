@@ -57,8 +57,9 @@ Open a browser and navigate to the following page:
 http://localhost:8000/calendar-ui-example.html
 ```
 
-The page should look like this: insert image here..
+The page should look like this:
 
+![](https://github.com/jdddog/uoacalendar-examples/blob/master/tutorial/calendar-ui.PNG)
 
 ## 7) The API
 
