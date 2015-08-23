@@ -23,7 +23,33 @@ You may need to restart your computer before completing the next steps.
 
 ## 5) Download dependencies and start the webserver
 
-## 6) Running your first example
+Open the command line at the uoacalendar-examples folder. To do this navigate to the uoacalendar-examples folder, hold shift, right click and select _open command window here_.
+
+Run the following command:
+
+```
+npm start
+```
+
+This downloads the dependencies for the project and starts a webserver. If it succeeds, the following will be displayed:
+
+```
+Starting up http-server, serving ./ on port: 8000
+Hit CTRL-C to stop the server
+```
+
+## 6) Running your first example program
+
+In this first example we will run the calendar user interface. You will use this when programming the API examples to check that your API calls are working.
+
+Open a browser and navigate to the following page:
+
+```
+http://localhost:8000/calendar-ui-example.html
+```
+
+The page should look like this: insert image here..
+
 
 ## 7) The API
 
