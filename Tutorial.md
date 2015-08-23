@@ -47,7 +47,7 @@ Starting up http-server, serving ./ on port: 8000
 Hit CTRL-C to stop the server
 ```
 
-## 8) Using your own API token
+## 6) Getting your own API token
 
 Download curl...
 
@@ -60,7 +60,7 @@ $ curl -X POST -d "username=$USERNAME&password=$PASSWORD" http://sitcalprd01.its
 
 Copy JUST the value of the token returned by the server. Make sure you keep this token safe as it is used by the server to determine the user that sends the requests as means of authentication.
 
-## 6) Running your first example program
+## 7) Running your first example program
 
 In this first example we will run the calendar user interface. You will use this when programming the API examples to check that your API calls are working.
 
@@ -74,7 +74,7 @@ The page should look like this:
 
 ![](https://github.com/jdddog/uoacalendar-examples/blob/master/tutorial/calendar-ui.PNG)
 
-## 7) The API
+## 8) The API
 
 We will now use the uoacalendar-js API to create a calendar, create an event and search for existing events. Boilerplate code has already been setup for you.
 
@@ -90,7 +90,7 @@ Each button calls a function in js/tutorial.js:
 
 You will add code to these functions whilst completing the following examples.
 
-### 7.1) Create a calendar
+### 8.1) Create a calendar
 
 The first step is to create a calendar.
 
@@ -133,7 +133,7 @@ Fill in the createCalendar function, using the addCalendar method of the UoACale
 
 > Note: All functions take `onSuccess` and `onError` callbacks as optional parameters, so you don't need to provide them if not needed.
 
-### 7.2) Create an event
+### 8.2) Create an event
 
 Next, call the addEvent method of the UoACalendarClient object to create an event.
 
@@ -168,7 +168,7 @@ You need to supply the calendarID you received previously, json data for the eve
 
 > There are a number of options for setting event data, examples include: {allDay: false, description: "My event description", end: new Date(), location: "work", reminder: "do this", start: new Date(), status: "In progress", summary: "hello", title: "hello", todo: false, url: "www.google.com"}
 
-### 7.3) Find an event
+### 8.3) Find an event
 
 The last function of UoACalendarClient object, findEvents, is used to return an array of events that have been added to the calendar.
 
