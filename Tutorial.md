@@ -23,7 +23,7 @@ You may need to restart your computer before completing the next steps.
 
 ## 5) Download dependencies and start the webserver
 
-Open the command line at the uoacalendar-examples folder. To do this navigate to the uoacalendar-examples folder, hold shift, right click and select _open command window here_.
+Open the command line at the uoacalendar-examples folder. To do this navigate to the folder containing uoacalendar-examples, hold shift, right click the uoacalendar-examples folder and select _open command window here_.
 
 Run the following command:
 
