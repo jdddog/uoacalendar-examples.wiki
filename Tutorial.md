@@ -36,24 +36,24 @@ Open the command line at the uoacalendar-examples folder. To do this navigate to
 
 Run the following command:
 
-```
+```bash
 npm start
 ```
 
 This command downloads the dependencies for the uoacalendar-examples and starts a webserver. If it succeeds, the following will be displayed:
 
-```
+```bash
 Starting up http-server, serving ./ on port: 8000
 Hit CTRL-C to stop the server
 ```
 
 ## 6) Getting your own API token
 
-Download curl...
+Before getting started you should obtain an API token, which can be retrieved using your UPI credentials.
 
-Before getting started you should obtain an API token, which can be retrieved using your UPI credentials:
+To do this, first [http://curl.haxx.se/latest.cgi?curl=win64-nossl](download curl.). Run the following from a command line window, substituing your UoA username and password. It returns an API token.
 
-```
+```bash
 $ curl -X POST -d "username=$USERNAME&password=$PASSWORD" http://sitcalprd01.its.auckland.ac.nz:8000/api-token-auth
 {"token":"<YOUR_API_TOKEN>"}
 ```
@@ -64,6 +64,18 @@ Copy JUST the value of the token returned by the server. Make sure you keep this
 
 In this first example we will run the calendar user interface. You will use this when programming the API examples to check that your API calls are working.
 
+You can substitute the API token your received in step 6 into the uoaCalendarApiToken value on line 28 of calendar-ui-example.html
+
+```javascript
+            uoaCalendar('#calendar', {
+                events: {
+                    uoaCalendarId: '1',
+                    uoaCalendarApiToken: 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJvcmlnX2lhdCI6MTQyMjQ5ODk0OSwiZXhwIjoxNDIyNDk5MjQ5LCJ1c2VyX2lkIjoyLCJ1c2VybmFtZSI6ImRldmVsb3BlciIsImVtYWlsIjoidGVzdEBhdWNrbGFuZC5hYy5ueiJ9.7jLkEBovT2HvT2noL4xdIhddaY8wpZpEVYEDHnnNm1Y',
+                    uoaCalendarHost: 'sitcalprd01.its.auckland.ac.nz',
+                    uoaCalendarPort: '345'
+                },
+```
+
 Open a browser and navigate to the following page:
 
 ```
@@ -73,6 +85,8 @@ http://localhost:8000/calendar-ui-example.html
 The page should look like this:
 
 ![](https://github.com/jdddog/uoacalendar-examples/blob/master/tutorial/calendar-ui.PNG)
+
+
 
 ## 8) The API
 
@@ -99,7 +113,7 @@ var client = new UoACalendarClient({ apiToken: "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1
 var calendarID;
 ```
 
-This code snippet creates a UoACalendarClient object, which is used to create calendars, events and search for already existing events. The variable calendarID is used to store the id of the calendar we create (next).
+This code snippet creates a UoACalendarClient object, which is used to create calendars, events and search for already existing events. The variable calendarID is used to store the id of the calendar we create (next). You can substitute the API token your received in step 6 into the apiToken value above.
 
 ```javascript
 function createCalendar()
@@ -135,7 +149,7 @@ Fill in the createCalendar function, using the addCalendar method of the UoACale
 
 ### 8.2) Create an event
 
-Next, call the addEvent method of the UoACalendarClient object to create an event.
+Next, fill in the addEvent function, which calls the addEvent method of the UoACalendarClient object to create an event.
 
 ```javascript
 function addEvent()
@@ -170,7 +184,7 @@ You need to supply the calendarID you received previously, json data for the eve
 
 ### 8.3) Find an event
 
-The last function of UoACalendarClient object, findEvents, is used to return an array of events that have been added to the calendar.
+Next, fill in the findEventfunction, which calls the findEvents function of UoACalendarClient object. This function returns an array of events that have been added to the calendar.
 
 ```javascript
 function findEvent()
@@ -197,4 +211,3 @@ function findEvent()
 ```
 
 The function finds events for a particular calender, specified by calendarID and a date range. Add callback methods to process the results.
-
