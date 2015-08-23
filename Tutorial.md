@@ -21,6 +21,15 @@ You may need to restart your computer before completing the next steps.
 
 ## 4) Fork and clone uoacalendar-examples
 
+We are now going to fork the uoacalendar-examples project so that you can make changes to it and commit them back to your own project if you wish.
+
+1. Navigate to the following GitHub project: github.com/jdddog/uoacalendar-examples
+2. Click Fork (top right corner of the screen)
+3. Click Clone in Desktop
+4. Choose a folder to clone the project and click OK. You should now see uoacalendar-examples appear in the list of cloned GitHub projects on the left in Git Desktop.
+
+To find the project in explorer, right click the uoacalendar-examples project in GitHub Desktop and choose Open in Explorer.
+
 ## 5) Download dependencies and start the webserver
 
 Open the command line at the uoacalendar-examples folder. To do this navigate to the folder containing uoacalendar-examples, hold shift, right click the uoacalendar-examples folder and select _open command window here_.
@@ -31,7 +40,7 @@ Run the following command:
 npm start
 ```
 
-This downloads the dependencies for the project and starts a webserver. If it succeeds, the following will be displayed:
+This command downloads the dependencies for the uoacalendar-examples and starts a webserver. If it succeeds, the following will be displayed:
 
 ```
 Starting up http-server, serving ./ on port: 8000
