@@ -67,6 +67,16 @@ We will now use the uoacalendar-js API to create a calendar, create an event and
 
 The html file for these examples is: tutorial.html (you shouldn't need to change this). The js file you will edit whilst writing these examples is: js/tutorial.js
 
+To run these examples, navigate to: http://localhost:8000/tutorial.html as shown below.
+
+Each button calls a function in js/tutorial.js:
+
+* Create calendar calls createCalendar()
+* Add event calls addEvent()
+* Find event calls findEvent()
+
+You will add code to these functions whilst completing the following examples.
+
 ### 7.1) Create a calendar
 
 ### 7.2) Create an event
