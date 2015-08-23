@@ -64,8 +64,6 @@ Copy JUST the value of the token returned by the server. Make sure you keep this
 
 In this first example we will run the calendar user interface. You will use this when programming the API examples to check that your API calls are working.
 
-You can substitute the API token your received in step 6 into the uoaCalendarApiToken value on line 28 of calendar-ui-example.html
-
 ```javascript
             uoaCalendar('#calendar', {
                 events: {
@@ -76,6 +74,10 @@ You can substitute the API token your received in step 6 into the uoaCalendarApi
                 },
 ```
 
+You can substitute the API token your received in step 6 into the uoaCalendarApiToken value on line 28 of calendar-ui-example.html
+
+To change the calendar that is visualised, change the uoaCalendarId variable value. It is set to 1 in this example.
+
 Open a browser and navigate to the following page:
 
 ```
@@ -85,8 +87,6 @@ http://localhost:8000/calendar-ui-example.html
 The page should look like this:
 
 ![](https://github.com/jdddog/uoacalendar-examples/blob/master/tutorial/calendar-ui.PNG)
-
-
 
 ## 8) The API
 
@@ -178,7 +178,7 @@ function addEvent()
 }
 ```
 
-You need to supply the calendarID you received previously, json data for the event (only title and start are compulsory) and the callbacks to process the results.
+You need to supply the calendarID you received previously, json data for the event (only title and start are compulsory) and the callbacks to process the results. If you want to see the events on the calendar visualisation from step 7, then set the calendarID to 1 (the default for the example in step 7), or set the uoaCalendarId variable value to the calendar you are adding events too (see step 7).
 
 > There are a number of options for setting event data, examples include: {allDay: false, description: "My event description", end: new Date(), location: "work", reminder: "do this", start: new Date(), status: "In progress", summary: "hello", title: "hello", todo: false, url: "www.google.com"}
 
