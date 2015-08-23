@@ -98,9 +98,9 @@ To run these examples, navigate to: http://localhost:8000/tutorial.html as shown
 
 Each button calls a function in js/tutorial.js:
 
-* Create calendar calls createCalendar()
-* Add event calls addEvent()
-* Find event calls findEvent()
+* Create calendar calls createCalendarClick()
+* Add event calls addEventClick()
+* Find event calls findEventClick()
 
 You will add code to these functions whilst completing the following examples.
 
@@ -116,7 +116,7 @@ var calendarID;
 This code snippet creates a UoACalendarClient object, which is used to create calendars, events and search for already existing events. The variable calendarID is used to store the id of the calendar we create (next). You can substitute the API token your received in step 6 into the apiToken value above.
 
 ```javascript
-function createCalendar()
+function createCalendarClick()
 {
     client.addCalendar("My Calendar",
 	
@@ -143,18 +143,18 @@ function createCalendar()
     );
 }
 ```
-Fill in the createCalendar function, using the addCalendar method of the UoACalendarClient object as shown below. The data object in the onSuccess callback contains the id of the new calendar (data.id) which you should store in calendarID for later use.
+Fill in the createCalendarClick function, using the addCalendar method of the UoACalendarClient object as shown below. The data object in the onSuccess callback contains the id of the new calendar (data.id) which you should store in calendarID for later use.
 
 > Note: All functions take `onSuccess` and `onError` callbacks as optional parameters, so you don't need to provide them if not needed.
 
 ### 8.2) Create an event
 
-Next, fill in the addEvent function, which calls the addEvent method of the UoACalendarClient object to create an event.
+Next, fill in the addEventClick function, which calls the addEvent method of the UoACalendarClient object to create an event.
 
 ```javascript
 function addEvent()
 {
-	client.addEvent(calendarID, { title: "hello", start: new Date()}, 
+	client.addEventClick(calendarID, { title: "hello", start: new Date()}, 
 		
 		/**
 		 * onSuccess callback
@@ -184,10 +184,10 @@ You need to supply the calendarID you received previously, json data for the eve
 
 ### 8.3) Find an event
 
-Next, fill in the findEventfunction, which calls the findEvents function of UoACalendarClient object. This function returns an array of events that have been added to the calendar.
+Next, fill in the findEventClick function, which calls the findEvents function of UoACalendarClient object. This function returns an array of events that have been added to the calendar.
 
 ```javascript
-function findEvent()
+function findEventClick()
 {
 	client.findEvents(calendarID, new Date(1977, 5, 25), new Date(),
 		
